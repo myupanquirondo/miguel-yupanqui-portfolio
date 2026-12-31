@@ -1,59 +1,82 @@
-# MiguelYupanquiPortfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.24.
+# Portafolio profesional — Miguel Yupanqui
 
-## Development server
+Portafolio personal orientado al análisis de datos, la visualización de
+información y la aplicación de soluciones a problemas de negocio,
+con especial interés en el sector bancario.
 
-To start a local development server, run:
+## Estado del proyecto
 
-```bash
-ng serve
-```
+En desarrollo.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Fecha de inicio: 31/12/2026.
 
-## Code scaffolding
+## Objetivos
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- Presentar mi perfil profesional.
+- Mostrar mi formación, habilidades y credenciales.
+- Publicar proyectos de análisis de datos.
+- Facilitar el contacto profesional.
 
-```bash
-ng generate component component-name
-```
+## Tecnologías
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+- Angular 21
+- TypeScript
+- HTML
+- SCSS
+- Angular Router
+- Git y GitHub
 
-```bash
-ng generate --help
-```
+## Entorno de desarrollo inicial
 
-## Building
+| Herramienta | Versión |
+| --- | --- |
+| Node.js | 24.21.0 |
+| NPM | 11.19.0 |
+| Angular CLI | 21.2.24 |
+| Git | 2.52.0 |
+| Visual Studio Code | 1.108.1 |
 
-To build the project run:
+## Instalación y ejecución local
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+Instalar las dependencias:
 
 ```bash
-ng e2e
+npm ci
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Iniciar el servidor de desarrollo:
 
-## Additional Resources
+```bash
+npm start
+```
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Acceder a http://localhost:4200/
+
+## Compilación de producción
+
+```bash
+npm run build
+```
+
+## Arquitectura planificada
+
+Arquitectura organizada por funcionalidades, con separación
+de componentes, páginas, modelos, datos, servicios y estilos.
+
+## Rutas planificadas
+
+| Página | Ruta |
+| --- | --- |
+| Inicio | / |
+| Sobre mí | /sobre-mi |
+| Proyectos | /proyectos |
+| Contacto | /contacto |
+
+## Repositorio
+
+https://github.com/myupanquirondo/miguel-yupanqui-portfolio
+
+## Autor
+
+Miguel Yupanqui Rondo.

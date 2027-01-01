@@ -10,3 +10,12 @@
 - Se creó la documentación inicial.
 
 **Estado:** Completada.
+
+## 01/01/2027 — Fase 2: Arquitectura
+
+- Se creó la arquitectura inicial del portafolio.
+- Se implementaron las páginas base y el layout principal.
+- Se configuraron las rutas y la carga diferida.
+- Se superaron las ocho pruebas y la compilación de producción.
+
+**Estado:** Completada.

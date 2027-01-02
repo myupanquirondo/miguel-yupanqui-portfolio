@@ -1,0 +1,55 @@
+@use 'mixins' as mixins;
+
+// Estilos generales
+
+body {
+  min-height: 100vh;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+}
+
+// Enlaces
+
+a {
+  color: var(--color-link);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--color-navy);
+}
+
+// Imágenes
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+// Accesibilidad
+
+:focus-visible {
+  outline: 3px solid var(--color-link);
+  outline-offset: 3px;
+}
+
+// Contenedor general
+
+.container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin-inline: auto;
+  padding-inline: var(--container-padding);
+}
+
+// Responsive — Móvil
+
+@include mixins.mobile {
+  .container {
+    padding-inline: var(--container-padding-mobile);
+  }
+}

@@ -1,0 +1,56 @@
+// Breakpoints
+
+$breakpoint-tablet: 1000px;
+$breakpoint-mobile: 700px;
+
+:root {
+  // Colores principales
+
+  --color-navy: #082b4d;
+  --color-primary: #087ac1;
+  --color-cyan: #25b4e6;
+  --color-light: #e0f0ff;
+  --color-background: #f5f8fc;
+  --color-text: #0f172a;
+
+  // Colores complementarios
+
+  --color-white: #ffffff;
+  --color-muted: #475569;
+  --color-border: #d4e0ec;
+  --color-link: #075e9b;
+
+  // Tipografía
+
+  --font-family-base: system-ui, 'Segoe UI', sans-serif;
+  --font-size-base: 1rem;
+  --line-height-base: 1.6;
+  --line-height-heading: 1.15;
+
+  // Espaciados
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  // Bordes
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  // Sombras
+
+  --shadow-card: 0 8px 24px rgba(8, 43, 77, 0.08);
+
+  // Contenedor
+
+  --container-max-width: 1280px;
+  --container-padding: 24px;
+  --container-padding-mobile: 16px;
+}

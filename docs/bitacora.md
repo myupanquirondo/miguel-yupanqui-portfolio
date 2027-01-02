@@ -19,3 +19,11 @@
 - Se superaron las ocho pruebas y la compilación de producción.
 
 **Estado:** Completada.
+
+## 02/01/2027 — Fase 3: Sistema de diseño global
+
+- Se definieron e integraron los estilos globales.
+- Se verificó la adaptación responsive y la navegación por teclado.
+- Se superaron las ocho pruebas y la compilación de producción.
+
+**Estado:** Completada.

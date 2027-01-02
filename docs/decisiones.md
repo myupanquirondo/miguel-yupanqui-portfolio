@@ -19,3 +19,9 @@
 - Internacionalización.
 - Validación de datos profesionales.
 - Configuración de publicación en Netlify.
+
+### 02/01/2027
+
+- Paleta de colores aprobada y tipografía system-ui inicialmente.
+- Imágenes WebP almacenadas localmente, sin Cloudinary por ahora.
+- Logo e iconos en la fase 4 e imagen principal en la fase 5.
